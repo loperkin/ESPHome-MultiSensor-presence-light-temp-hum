@@ -58,14 +58,16 @@ Everything needed to explore and reproduce the project is organized in this repo
 
 | Folder / Resource | Description |
 |---|---|
-| **Firmware** | ESPHome configuration for the MultiSensor |
-| **Automation Examples** | Example Home Assistant automations |
-| **3D Print** | STL files for printing the original MultiSensor enclosure |
-| **Gerber Files** | PCB manufacturing files included in the repository |
-| **Wiring Diagram** | Connections for the ESP32-C3 and sensors |
-| **LICENSE.md** | Licensing information for the project |
+| [Firmware](firmware/multisensor.yaml) | ESPHome configuration for the MultiSensor |
+| [Automation examples](automationExamples/) | Example Home Assistant automations |
+| [3D print files](3D%20Print/) | STL files for printing the original MultiSensor enclosure |
+| [Gerber files](Gerber/) | PCB manufacturing files included in the repository |
+| [Wiring diagram](#wiring) | Connections for the ESP32-C3 and sensors |
+| [License](LICENSE.md) | Licensing information for the project |
 
 ### Quick Links
+
+- [Read the illustrated build guide on PIP Builds](https://pipbuilds.com/projects/multi-sensor/)
 
 - [**Watch the YouTube Demo →**](https://youtu.be/qFK2t_15cas)
 - [**Download the 3D Printing Files →**](./3D%20Print/)
@@ -126,7 +128,7 @@ This is still a great way to build the project if you're learning, experimenting
 
 ## ESPHome Firmware
 
-The ESPHome configuration for this project is located in the **Firmware** folder.
+The ESPHome configuration for this project is located in the [firmware folder](firmware/).
 
 Take some time to read through the configuration before using it. You'll need to copy or modify the appropriate components for your own ESPHome device and Home Assistant installation.
 
