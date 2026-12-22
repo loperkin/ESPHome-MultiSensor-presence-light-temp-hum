@@ -197,17 +197,8 @@ You do **not** need to purchase a PCB from me to build this project. The hardwar
 
 If you don't want to order and assemble the PCB yourself, I also have a couple of options available.
 
-### PCB Only
+[**Order Here →**](https://checkout.pipbuilds.com/products/pip-original-esphome-multisensor)
 
-For anyone who already has the components and just wants the custom board:
-
-[**Purchase PCB →**](https://www.paypal.com/instantcommerce/checkout/GRGFRKEN94Z84)
-
-### PCB + Components
-
-For anyone who wants the PCB along with the components needed for the MultiSensor:
-
-[**Purchase PCB and Components →**](https://www.paypal.com/instantcommerce/checkout/KM33ATDQLENEC)
 
 ---
 
